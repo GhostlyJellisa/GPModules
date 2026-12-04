@@ -20,8 +20,10 @@ Parent(Index)
             Parent        Child left, right
 ```
 ## The gist
-- Heap sort only able to handle single directional sorting
 - Root is the smallest (or largest) value, and parents and child must maintain that relationship (but not among the same generation since we don't need that)
 - insert the new value onto the last position on the list, then swap it up if it is smaller (or larger) than its parent node repeatedly and stop if it is at root
-- To get the first member of the stack, like its the root, then move the last element to the root (trust the science bro) then sort it up the list
-## My sources: chatgpt, explaination is my own idea
+- To read or remove the first member of the stack, like its the root, then move the last element to the root (trust the science bro) then sort it up the list
+
+that is literally it
+
+## My teacher: chatgpt, explaination is my own word
