@@ -1,0 +1,22 @@
+main function
+function PolygonOperation(PolygonA ,PolygonB,Type) 
+  
+  Create a linked list of PolyA the Operated polygon
+  Create a REVERSE linked list of PolyB the operating polygon
+  
+  Detect intersections between edges (edge cases mentioned later)
+  If no intersection at all then check hole cases
+  Sort and insert intersection according to List winding
+  Construct the final result
+
+
+Rules for intersection:
+  intersection can return 0-2 points (1 for intersection, 1 for touching, 2 for overlap, 0 otherwise)
+  if 1 intersection and it is a vertex of any poly, discard result
+  if 2 intersections and 2 points belong to different polygon, make entry or exit accordingly (also do not make exit if it is overlaping another entry inside a different overlap on the same polygon)
+  if 2 intersections and both points belong to polyB then the start (according to winding and entry rule of poly B) the entry and-
+    the end of the overlap the exit (set it to entry if it is overlapping with another overlap entry to avoid creating another starting position)
+  if 2 intersections and both points belong to polyA then both points should be exit
+
+  
+  
